@@ -1,6 +1,6 @@
 [package]
 name          = "freeeeg"
-version       = "0.0.1"
+version       = "0.0.2"
 edition       = "2021"
 rust-version  = "1.85"
 description   = "Rust driver for FreeEEG32, FreeEEG128 and IronBCI32 EEG boards over USB serial"
